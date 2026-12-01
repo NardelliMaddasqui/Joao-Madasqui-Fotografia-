@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Madasqui Fotografia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">João Madasqui Fotografia</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="gallery.html" class="active">Galeria</a></li>        
+      <li><a href="services.html">Serviços</a></li>
+      <li><a href="blog.html">Sobre mim</a></li>
+      <li><a href="orcamentos.html">Entre em contato</a></li>
+    </ul>
+  </nav>
+
+  <div class="shortcuts-grid">
+        <!-- Registro 2026-11-27: para criar outro atalho, duplique o link e troque #album4, a imagem e o rótulo. O destino deve corresponder ao id de um album-panel. -->
+        <a href="gallery.html#album4" class="shortcut-card">
+          <img src="Fotos/bia/IMG_1424.jpg" alt="Galeria" />
+          <div class="shortcut-label">Ensaio Corporativo - Bia Lopes</div>
+        </a>
+
+        <a href="gallery.html#album3" class="shortcut-card">
+          <img src="Fotos/juliana/IMG_3647.jpg" alt="Galeria" />
+          <div class="shortcut-label">Ensaio da família Araújo Pereira</div>
+        </a>
+
+        <a href="gallery.html#album5" class="shortcut-card">
+          <img src="Fotos/gabi/IMG_3013.jpg" alt="Galeria" />
+          <div class="shortcut-label">Ensaio da Gabi e Ceci</div>
+        </a>
+
+        <a href="gallery.html#album6" class="shortcut-card">
+          <img src="Fotos/camila/IMG_3124.jpg" alt="Galeria" />
+          <div class="shortcut-label">Ensaio da Camila</div>
+        </a>
+
+  </div>
+
+  <main>
+    <div class="container">
+    
+
+
+
+    <!-- Cabeçalho da galeria -->
+    <section class="gallery-hero">
+      <h1 class="section-title">Como eu vejo o mundo</h1>
+    </section>
+
+    <!-- ABAS + ÁLBUNS -->
+    <section class="album-tabs-section">
+
+      <!-- Botões de aba — adicione ou remova conforme seus trabalhos -->
+      <div class="album-tabs" id="albumTabs">
+        <button type="button" class="album-tab" data-album="album1">Fotos em emoções abstratas...</button>
+        <button type="button" class="album-tab" data-album="album2">Cores: Além do Vibrate</button>
+       <!-- <button type="button" class="album-tab" data-album="album3">Trabalho 3</button> -->
+       <!--<button type="button" class="album-tab" data-album="album4">Trabalho 4</button> -->
+        <!-- Copie a linha acima para adicionar mais trabalhos -->
+      </div>
+
+      <!-- =============================================
+           ÁLBUM 1
+           Para adicionar fotos: copie um .gallery-item
+           e troque o src pela sua imagem.
+      ============================================= -->
+      <div class="album-panel" id="album1">
+        <h2>E em cores nulas.</h2>
+        <p class="album-desc">"Normalmente, as fotos em branco e preto têm a intenção de remover boa parte das distrações da cena, levando o fruidor a relevar seu olhar à emoção e ao que está retratado,
+assim trazendo certa sensação de impacto, que, junto às cores nulas, fazem dessas fotos as que mais demonstram a emoção e a profundidade de cada pessoa e cenário,
+assim fazendo com que o branco e preto traga este alto contraste".
+- E como essa forma de fotografia se assemelha tanto a aquelas fotos de câmera antiga?
+"Esse estilo de fotografia é casualmente pensada para ter essa atmosfera clássica, protagonizando o assunto da foto e as expressões para que ela fique ainda mais impactante".      </p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="Fotos/IMG_1747c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_1450c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_3295c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_3647c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_4969c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_3853c.jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <!-- =============================================
+           ÁLBUM 2
+      ============================================= -->
+      <div class="album-panel" id="album2">
+        <h2></h2>
+        <p class="album-desc">A cor de uma foto define quase que totalmente o tipo de expressão afim de ser mostrada,
+e é ela que define a minha identidade e visão artística para cada momento.
+Dessa forma, posso definir isto como um algo que revela mais sobre a cena em questão, que permite ao espectador interpretar a foto de mais olhares. Essa cor que escolhi para minha fotografia é uma forma de deixar o céu com cores vivas a ponto de parecer que veio de um sonho.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="Fotos/IMG_3899c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_8888c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_3755c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_6090c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_6187c.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/IMG_8110c.jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <!-- =============================================
+           ÁLBUM 3
+      ============================================= -->
+      <div class="album-panel" id="album3">
+        <h2>Ensaio em família Pereira</h2>
+        <p class="album-desc">Uma manhã com um sol reluzente e uma atmosfera encantadora em um rancho, com momentos de alegria e conexão entre a família.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3361.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3362.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3365.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3368.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3376.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3389.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3405.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3406.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3429.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3440.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3448.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3452.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3456.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3475.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3483.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3489.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3498.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3500.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3503.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3509.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3518.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3563.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3580.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3596.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3599.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3602.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3608.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3614.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3617.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3627.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3642.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3647.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3655.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3659.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3668.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3689.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3712.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3721.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3734.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3741.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3755.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/IMG_3781.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/SAM_0827.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/SAM_0830.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/SAM_0832.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/SAM_0833.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/juliana/colorida%20(1%20de%201).jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <!-- =============================================
+           ÁLBUM 4
+      ============================================= -->
+      <div class="album-panel" id="album4">
+        <h2>Ensaio Corporativo - Bia Lopes Sales</h2>
+        <p class="album-desc">Esse ensaio corporativo foi pensado para representar a identidade visual e o profissionalismo da Bia de forma Vibrante e Alegre. Cada ambiente foi pensado para mostrar um pouco de sua Consultoria de Imagem da maneira mais autêntica possível, realçando tanto os detalhes de seu trabalho quanto a sua leveza.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1264.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1265.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1275.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1277.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1284.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1286.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1288.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1294.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1295.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1303.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1308.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1316.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1334.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1347.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1349.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1352.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1357.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1358.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1384.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1397.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1401.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1407.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1411.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1418.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1424.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1426.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1427.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1431.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1438.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1445.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1463.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1475.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1478.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1480.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1488.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1498.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1506.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1516.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1520.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1521.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1523.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1525.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1532.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1539.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1541.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1546.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1547.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1550.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1556.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1559.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1564.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1574.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1579.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1591.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1595.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1599.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1605.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1607.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1609.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1617.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1622.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1635.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1639.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1641.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1643.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1646.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1654.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1656.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1667.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1678.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1679.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1682.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1685.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1686.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1687.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1691.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1693.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1694.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1700.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1701.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1703.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1704.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1708.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1714.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1717.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1726.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/bia/IMG_1727.jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <div class="album-panel" id="album5">
+        <h2>Ensaio de mãe e filha da Gabi e Ceci</h2>
+        <p class="album-desc">Ensaio fotográfico da Gabi e Ceci.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2472.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2477.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2481.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2486.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2503.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2506.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2511.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2523.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2530.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2531.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2537.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2542.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2549.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2550.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2552.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2553.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2569.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2585.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2591.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2617.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2618.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2623.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2641.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2680.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2697.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2707.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2714.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2715.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2719.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2731.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2735.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2743.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2747.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2753.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2757.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2766.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2784.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2791.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2798.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2836.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2856.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2857.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2861.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2873.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2901.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2904.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2909.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2939.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2968.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2980.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_2992.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3013.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3024.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3069.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3120.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3139.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3149.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3163.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3165.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3197.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3223.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3231.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3257.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3292.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3295.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3318.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3336.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3337.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3351.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3353.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/gabi/IMG_3354.jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <div class="album-panel" id="album6">
+        <h2>Ensaio Corporativo da Camila</h2>
+        <p class="album-desc">Ensaio fotográfico da Camila.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3050.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3051.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3057.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3062.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3064.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3068.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3069.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3074.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3076.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3077.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3091.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3097-2.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3097.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3108-2.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3108.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3112.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3114.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3115.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3120.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3124-2.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3124.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3129.jpg" alt="" /></div>    
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3133.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3135.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3137.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3140.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3145.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3147.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3148.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3149.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3153.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3157.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3159.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3160.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3162.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3167.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3170.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3176.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3187.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3188.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3189.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3192.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3195.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3198.jpg" alt="" /></div>
+          <div class="gallery-item"><img src="Fotos/camila/IMG_3199.jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <!--
+        COMO ADICIONAR UM NOVO ÁLBUM:
+        1. Copie o bloco <div class="album-panel" id="albumN"> acima
+        2. Troque o id para "album7", "album8", etc.
+        3. Adicione um botão na lista .album-tabs:
+           <button type="button" class="album-tab" data-album="album7">Trabalho 7</button>
+        4. Coloque as fotos em Fotos/album7/
+      -->
+
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Entre em contato:</p>
+    <p>
+      <span>📞 (14) 1499181-3821</span>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <span>✉️ jvnmadasqui@gmail.com</span>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
